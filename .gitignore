@@ -1,0 +1,16 @@
+# Node
+node_modules/
+
+# Kernel build artifacts
+kernel/*.o
+kernel/*.ko
+kernel/*.mod.*
+kernel/.tmp_versions/
+
+# Editor / OS files
+*.swp
+*.swo
+.DS_Store
+
+# Environment variables
+.env

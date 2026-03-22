@@ -1,0 +1,13 @@
+{
+  "name": "agentic-linux-system-debugger",
+  "version": "0.1.0",
+  "description": "Node.js service that reads kernel monitoring data from /proc/agent_monitor and runs AI-driven analysis.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "MIT"
+}
